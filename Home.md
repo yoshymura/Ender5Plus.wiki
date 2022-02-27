@@ -8,3 +8,5 @@
 1. rp2040
 2. stm32f1 (carte bluepill)
 3. Octopus et SKR-PRO
+
+### _Ce guide va évoluer au fil du temps_
